@@ -675,3 +675,39 @@ Prima verificare (comanda add) pentru cele 5 produse.
 [13] Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus
   375.00 RON
 
+=== 2026-12-08 09:48 ===
+[1] Solenoid - Mircea Cartarescu
+  101.15 RON  (-17.85 față de 119.00)
+  🔔 SCĂDERE: Solenoid - Mircea Cartarescu a scăzut cu 17.85 RON (-15.0%): 119.00 -> 101.15
+[2] Lego Classic. Caramizi transparente creative
+  166.90 RON  [stoc epuizat]
+[3] Lego Creator: Buchet de tradafiri
+  351.90 RON
+[4] Catan. Jocul de baza
+  193.00 RON  [stoc epuizat]
+[5] Catan. Big Box
+  328.50 RON  (-36.50 față de 365.00)
+  🔔 SCĂDERE: Catan. Big Box a scăzut cu 36.50 RON (-10.0%): 365.00 -> 328.50
+[6] Catan. Duelul
+  101.70 RON  (-11.30 față de 113.00)
+  🔔 SCĂDERE: Catan. Duelul a scăzut cu 11.30 RON (-10.0%): 113.00 -> 101.70
+[7] Atomic Habits - James Clear
+  60.00 RON  (-11.25 față de 71.25)
+  🔔 PRAG ATINS: Atomic Habits - James Clear costă 60.00 RON (prag: 60.00 RON)
+  🔔 SCĂDERE: Atomic Habits - James Clear a scăzut cu 11.25 RON (-15.8%): 71.25 -> 60.00
+[8] Dixit. Joc de societate
+  140.16 RON  (-24.74 față de 164.90)
+  🔔 PRAG ATINS: Dixit. Joc de societate costă 140.16 RON (prag: 145.00 RON)
+  🔔 SCĂDERE: Dixit. Joc de societate a scăzut cu 24.74 RON (-15.0%): 164.90 -> 140.16
+[9] Biblioteca de la Miezul Noptii - Matt Haig
+  52.49 RON
+[10] A Boy Called Christmas - Matt Haig
+  43.15 RON  (-8.63 față de 51.78)
+  🔔 SCĂDERE: A Boy Called Christmas - Matt Haig a scăzut cu 8.63 RON (-16.7%): 51.78 -> 43.15
+[11] Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb
+  269.00 RON
+[12] Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru
+  1479.00 RON
+[13] Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus
+  375.00 RON
+

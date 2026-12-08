@@ -138,6 +138,8 @@ Produsele adăugate mai târziu au de aceea un istoric mai scurt. Data adăugăr
 
 | Fișier | Conținut |
 |---|---|
+| `date/RAPORT.md` | raportul complet: rezumat, produse, schimbări, alerte și toate graficele |
+| `date/raport.pdf` | același raport, ca PDF |
 | `date/prices.db` | baza de date cu tot istoricul |
 | `date/istoric.csv` | istoricul exportat cu `python tracker.py export` |
 | `date/grafice/` | graficul fiecărui produs (`python tracker.py plot N`) |

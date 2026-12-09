@@ -1,6 +1,6 @@
 # Raport Price Tracker
 
-Raport generat automat din datele colectate (`date/prices.db`), actualizat la 09.12.2026 09:49.
+Raport generat automat din datele colectate (`date/prices.db`), actualizat la 09.12.2026 20:48.
 
 ## Rezumat
 
@@ -8,10 +8,10 @@ Raport generat automat din datele colectate (`date/prices.db`), actualizat la 09
 |---|---|
 | Perioada | 25 nov – 9 dec 2026 |
 | Produse urmărite | 13 (Libris: 10, Dedeman: 3) |
-| Verificări | 30 |
-| Prețuri salvate | 362 |
+| Verificări | 31 |
+| Prețuri salvate | 375 |
 | Schimbări de preț | 13 (8 scăderi, 5 creșteri), la 10 produse |
-| Alerte | 14 (8 scăderi, 6 praguri atinse) |
+| Alerte | 16 (8 scăderi, 8 praguri atinse) |
 | Erori la verificare | 0 |
 
 ## Produse
@@ -70,83 +70,85 @@ Prețuri în RON. Variația compară prima și ultima verificare.
 | 8 dec 20:48 | Prag atins | Dixit | costă 140.16 RON (prag: 145.00 RON) |
 | 9 dec 09:48 | Prag atins | Atomic Habits | costă 60.00 RON (prag: 60.00 RON) |
 | 9 dec 09:48 | Prag atins | Dixit | costă 140.16 RON (prag: 145.00 RON) |
+| 9 dec 20:48 | Prag atins | Atomic Habits | costă 60.00 RON (prag: 60.00 RON) |
+| 9 dec 20:48 | Prag atins | Dixit | costă 140.16 RON (prag: 145.00 RON) |
 
 ## Graficele
 
 ### 1. Solenoid (Cărtărescu) (Libris)
 
-Preț între 101,15 și 119,00 RON, 30 verificări, 1 schimbări.
+Preț între 101,15 și 119,00 RON, 31 verificări, 1 schimbări.
 
 ![Solenoid (Cărtărescu)](grafice/grafic_1.png)
 
 ### 2. LEGO Classic transparente (Libris)
 
-Preț între 166,90 și 166,90 RON, 30 verificări, 0 schimbări.
+Preț între 166,90 și 166,90 RON, 31 verificări, 0 schimbări.
 
 ![LEGO Classic transparente](grafice/grafic_2.png)
 
 ### 3. LEGO Creator Buchet de trandafiri (Libris)
 
-Preț între 351,90 și 351,90 RON, 30 verificări, 0 schimbări.
+Preț între 351,90 și 351,90 RON, 31 verificări, 0 schimbări.
 
 ![LEGO Creator Buchet de trandafiri](grafice/grafic_3.png)
 
 ### 4. Catan – jocul de bază (Libris)
 
-Preț între 193,00 și 193,00 RON, 30 verificări, 0 schimbări.
+Preț între 193,00 și 193,00 RON, 31 verificări, 0 schimbări.
 
 ![Catan – jocul de bază](grafice/grafic_4.png)
 
 ### 5. Catan Big Box (Libris)
 
-Preț între 328,50 și 365,00 RON, 30 verificări, 1 schimbări.
+Preț între 328,50 și 365,00 RON, 31 verificări, 1 schimbări.
 
 ![Catan Big Box](grafice/grafic_5.png)
 
 ### 6. Catan Duelul (Libris)
 
-Preț între 101,70 și 113,00 RON, 29 verificări, 1 schimbări.
+Preț între 101,70 și 113,00 RON, 30 verificări, 1 schimbări.
 
 ![Catan Duelul](grafice/grafic_6.png)
 
 ### 7. Atomic Habits (Libris)
 
-Preț între 60,00 și 71,25 RON, 29 verificări, 1 schimbări.
+Preț între 60,00 și 71,25 RON, 30 verificări, 1 schimbări.
 
 ![Atomic Habits](grafice/grafic_7.png)
 
 ### 8. Dixit (Libris)
 
-Preț între 140,16 și 164,90 RON, 29 verificări, 1 schimbări.
+Preț între 140,16 și 164,90 RON, 30 verificări, 1 schimbări.
 
 ![Dixit](grafice/grafic_8.png)
 
 ### 9. Biblioteca de la Miezul Nopții (Libris)
 
-Preț între 52,49 și 55,99 RON, 25 verificări, 1 schimbări.
+Preț între 52,49 și 55,99 RON, 26 verificări, 1 schimbări.
 
 ![Biblioteca de la Miezul Nopții](grafice/grafic_9.png)
 
 ### 10. A Boy Called Christmas (Libris)
 
-Preț între 43,15 și 51,78 RON, 25 verificări, 3 schimbări.
+Preț între 43,15 și 51,78 RON, 26 verificări, 3 schimbări.
 
 ![A Boy Called Christmas](grafice/grafic_10.png)
 
 ### 11. Cameră Tapo TC43 (Dedeman)
 
-Preț între 189,00 și 269,00 RON, 25 verificări, 1 schimbări.
+Preț între 189,00 și 269,00 RON, 26 verificări, 1 schimbări.
 
 ![Cameră Tapo TC43](grafice/grafic_11.png)
 
 ### 12. Espressor Samus Perfection (Dedeman)
 
-Preț între 1.298,00 și 1.479,00 RON, 25 verificări, 2 schimbări.
+Preț între 1.298,00 și 1.479,00 RON, 26 verificări, 2 schimbări.
 
 ![Espressor Samus Perfection](grafice/grafic_12.png)
 
 ### 13. Brad artificial 180 cm (Dedeman)
 
-Preț între 300,00 și 375,00 RON, 25 verificări, 1 schimbări.
+Preț între 300,00 și 375,00 RON, 26 verificări, 1 schimbări.
 
 ![Brad artificial 180 cm](grafice/grafic_13.png)

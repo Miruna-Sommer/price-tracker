@@ -29,6 +29,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 1,Solenoid - Mircea Cartarescu,https://www.libris.ro/carte/solenoid-mircea-cartarescu/46514293,101.15,RON,1,2026-12-08T09:48:15
 1,Solenoid - Mircea Cartarescu,https://www.libris.ro/carte/solenoid-mircea-cartarescu/46514293,101.15,RON,1,2026-12-08T20:47:47
 1,Solenoid - Mircea Cartarescu,https://www.libris.ro/carte/solenoid-mircea-cartarescu/46514293,101.15,RON,1,2026-12-09T09:48:18
+1,Solenoid - Mircea Cartarescu,https://www.libris.ro/carte/solenoid-mircea-cartarescu/46514293,101.15,RON,1,2026-12-09T20:47:41
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-11-25T08:20:28
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-11-25T09:48:43
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-11-25T20:47:50
@@ -59,6 +60,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-12-08T09:48:19
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-12-08T20:47:51
 2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-12-09T09:48:22
+2,Lego Classic. Caramizi transparente creative,https://www.libris.ro/lego-classic-caramizi-transparente-creative-LEG-11013--p21558928.html,166.9,RON,0,2026-12-09T20:47:45
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-11-25T08:20:30
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-11-25T09:48:47
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-11-25T20:47:54
@@ -89,6 +91,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-12-08T09:48:23
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-12-08T20:47:55
 3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-12-09T09:48:26
+3,Lego Creator: Buchet de tradafiri,https://www.libris.ro/lego-creator-buchet-de-tradafiri-LEG-10328--p38412234.html,351.9,RON,1,2026-12-09T20:47:49
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-11-25T08:21:48
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-11-25T09:48:51
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-11-25T20:47:58
@@ -119,6 +122,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-12-08T09:48:27
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-12-08T20:47:59
 4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-12-09T09:48:29
+4,Catan. Jocul de baza,https://www.libris.ro/joc/catan-jocul-de-baza/995788,193.0,RON,0,2026-12-09T20:47:53
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,365.0,RON,1,2026-11-25T08:21:49
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,365.0,RON,1,2026-11-25T09:48:55
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,365.0,RON,1,2026-11-25T20:48:02
@@ -149,6 +153,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,328.5,RON,1,2026-12-08T09:48:30
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,328.5,RON,1,2026-12-08T20:48:03
 5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,328.5,RON,1,2026-12-09T09:48:33
+5,Catan. Big Box,https://www.libris.ro/joc/catan-big-box/42455546,328.5,RON,1,2026-12-09T20:47:57
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,113.0,RON,1,2026-11-25T10:52:04
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,113.0,RON,1,2026-11-25T20:48:06
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,113.0,RON,1,2026-11-26T09:48:13
@@ -178,6 +183,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,101.7,RON,1,2026-12-08T09:48:34
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,101.7,RON,1,2026-12-08T20:48:07
 6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,101.7,RON,1,2026-12-09T09:48:37
+6,Catan. Duelul,https://www.libris.ro/joc/catan-duelul/28595189,101.7,RON,1,2026-12-09T20:48:01
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,71.25,RON,1,2026-11-25T10:52:58
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,71.25,RON,1,2026-11-25T20:48:10
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,71.25,RON,1,2026-11-26T09:48:17
@@ -207,6 +213,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,60.0,RON,1,2026-12-08T09:48:38
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,60.0,RON,1,2026-12-08T20:48:11
 7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,60.0,RON,1,2026-12-09T09:48:41
+7,Atomic Habits - James Clear,https://www.libris.ro/atomic-habits-james-clear-TRE978-606-789-174-4--p10904880.html,60.0,RON,1,2026-12-09T20:48:04
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,164.9,RON,1,2026-11-25T10:53:00
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,164.9,RON,1,2026-11-25T20:48:14
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,164.9,RON,1,2026-11-26T09:48:21
@@ -236,6 +243,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,140.16,RON,1,2026-12-08T09:48:42
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,140.16,RON,0,2026-12-08T20:48:15
 8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,140.16,RON,0,2026-12-09T09:48:44
+8,Dixit. Joc de societate,https://www.libris.ro/joc/dixit-joc-de-societate/28594300,140.16,RON,0,2026-12-09T20:48:08
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,55.99,RON,1,2026-11-27T11:24:49
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,55.99,RON,1,2026-11-27T20:49:29
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,55.99,RON,1,2026-11-28T09:48:44
@@ -261,6 +269,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,52.49,RON,1,2026-12-08T09:48:46
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,52.49,RON,0,2026-12-08T20:48:18
 9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,52.49,RON,0,2026-12-09T09:48:48
+9,Biblioteca de la Miezul Noptii - Matt Haig,https://www.libris.ro/biblioteca-de-la-miezul-noptii-matt-haig-NEM978-606-43-1124-5--p27426651.html,52.49,RON,0,2026-12-09T20:48:12
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,46.02,RON,1,2026-11-27T11:24:51
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,46.02,RON,1,2026-11-27T20:49:33
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,46.02,RON,1,2026-11-28T09:48:48
@@ -286,6 +295,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,43.15,RON,1,2026-12-08T09:48:50
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,43.15,RON,1,2026-12-08T20:48:22
 10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,43.15,RON,1,2026-12-09T09:48:52
+10,A Boy Called Christmas - Matt Haig,https://www.libris.ro/boy-called-christmas-BRT9781782118268--p10704890.html,43.15,RON,1,2026-12-09T20:48:16
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,189.0,RON,1,2026-11-27T11:31:49
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,189.0,RON,1,2026-11-27T20:49:35
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,189.0,RON,1,2026-11-28T09:48:50
@@ -311,6 +321,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,269.0,RON,1,2026-12-08T09:48:52
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,269.0,RON,1,2026-12-08T20:48:25
 11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,269.0,RON,1,2026-12-09T09:48:54
+11,"Camera de supraveghere smart / inteligenta Tapo TC43, 5 MP, 3K, Pan/Tilt, microfon, difuzor, alb",https://www.dedeman.ro/ro/camera-de-supraveghere-smart/-inteligenta-tapo-tc43-5-mp-3k-pan/tilt-microfon-difuzor-alb/p/1107939,269.0,RON,1,2026-12-09T20:48:18
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1298.0,RON,1,2026-11-27T11:31:51
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1298.0,RON,1,2026-11-27T20:49:39
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1298.0,RON,1,2026-11-28T09:48:54
@@ -336,6 +347,7 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1479.0,RON,1,2026-12-08T09:48:56
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1479.0,RON,1,2026-12-08T20:48:29
 12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1479.0,RON,1,2026-12-09T09:48:58
+12,"Espressor cafea, Samus Perfection, automat, rasnita incorporata, cafea boabe, 15 bar, 1350 W, capacitate 1.5 litri, capacitate rasnita 300 g, rezervor lapte 300 ml, 9 tipuri de bauturi, control touch, protectie supraincalzire, negru",https://www.dedeman.ro/ro/espressor-cafea-samus-perfection-automat-rasnita-incorporata-cafea-boabe-15-bar-1350-w-capacitate-1-5-litri-capacitate-rasnita-300-g-rezervor-lapte-300-ml-9-tipuri-de-bauturi-control-touch-protectie-supraincalzire-negru/p/3049919,1479.0,RON,1,2026-12-09T20:48:22
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,300.0,RON,1,2026-11-27T11:31:53
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,300.0,RON,1,2026-11-27T20:49:43
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,300.0,RON,1,2026-11-28T09:48:58
@@ -361,3 +373,4 @@ id_produs,nume,url,pret,moneda,in_stoc,data
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,375.0,RON,1,2026-12-08T09:49:00
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,375.0,RON,1,2026-12-08T20:48:33
 13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,375.0,RON,1,2026-12-09T09:49:02
+13,"Brad artificial de Craciun, 772-180, cu aspect de zapada, fructe rosii si conuri de pin, verde, 180 cm, suport inclus",https://www.dedeman.ro/ro/brad-artificial-de-craciun-772-180-cu-aspect-de-zapada-fructe-rosii-si-conuri-de-pin-verde-180-cm-suport-inclus/p/8124547,375.0,RON,1,2026-12-09T20:48:26
